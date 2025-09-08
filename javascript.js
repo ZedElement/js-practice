@@ -43,11 +43,45 @@
 // Tasks
 
 
-let name = "Mohamed";
-let admin = name;
+// let name = "Mohamed";
+// let admin = name;
 
-alert(admin);
+// alert(admin);
 
 
-let ourPlanetName = "Earth";
-let currentUserName; "Mohamed";
+// let ourPlanetName = "Earth";
+// let currentUserName; "Mohamed";
+
+
+
+// - 08/09/2025 
+// - https://javascript.info/operators
+
+
+// (1)
+// let a = 1, b = 1;
+// let c = ++a; //?
+// let d = b++; //?
+
+// console.log(a);
+// console.log(b);
+// console.log(c);
+// console.log(d);
+
+
+
+// (2)
+// let a = 2;
+// let x = 1 + (a *= 2);
+
+// alert(a);
+// alert(x);
+
+
+// (3)
+// result should be 3 as task requires..
+
+let a = prompt("First number?", 1);
+let b = prompt("Second number?", 2);
+
+alert(+a + +b); // 12
